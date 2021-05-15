@@ -1,1 +1,2 @@
-Welcome to the Mappet wiki!
+Йо, вы попали на вики-страницу маппета.
+Оригинальное вики [тут](https://github.com/mchorse/mappet/wiki), здесь находится перевод за авторством Дюхи.
